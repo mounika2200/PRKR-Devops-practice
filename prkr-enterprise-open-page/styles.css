@@ -1,0 +1,28 @@
+/* Basic, lightweight styles for the PRKR Enterprise open page */
+:root{
+  --bg:#f7f9fb;
+  --card:#ffffff;
+  --accent:#0b66ff;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;background:var(--bg);color:#111}
+.container{max-width:1000px;margin:0 auto;padding:2rem}
+.site-header{background:#fff;border-bottom:1px solid #e6e9ef}
+.site-header .container{display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:1.2rem;margin:0}
+.nav a{margin-left:1rem;color:var(--muted);text-decoration:none}
+.hero{padding:4rem 0;background:linear-gradient(180deg, #fff, var(--bg))}
+.hero .lead{color:var(--muted);max-width:60%}
+.cta-row{margin-top:1.25rem}
+.btn{display:inline-block;padding:.6rem 1rem;border-radius:6px;text-decoration:none;font-weight:600}
+.btn.primary{background:var(--accent);color:white}
+.btn.outline{border:1px solid #dfe7ff;color:var(--accent);background:transparent;margin-left:.5rem}
+.features h3, .contact h3{margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem}
+.card{background:var(--card);padding:1rem;border-radius:8px;box-shadow:0 6px 18px rgba(15,20,30,0.04)}
+.site-footer{padding:1rem 0;text-align:center;color:var(--muted);font-size:.9rem;margin-top:2rem}
+@media (max-width:600px){
+  .hero .lead{max-width:100%}
+  .site-header .container{padding:0 1rem}
+}
